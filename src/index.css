@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #00E5FF;
+  --primary-foreground: #09111E;
+  --secondary: #10B981;
+  --secondary-foreground: #052E16;
+  --tertiary: #F59E0B;
+  --surface: #161F30;
+  --surface-elevated: #1E293B;
+  --surface-border: #2D3B52;
+  --on-surface: #F1F5F9;
+  --on-surface-variant: #94A3B8;
+  --background: #0B1220;
+
+  --node-trailhead: #00E5FF;
+  --node-lore: #10B981;
+  --node-puzzle: #F59E0B;
+  --node-hive: #A855F7;
+  --node-climax: #EF4444;
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    background-color: var(--background);
+    color: var(--on-surface);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.blueprint-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(45, 59, 82, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45, 59, 82, 0.35) 1px, transparent 1px);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+@keyframes wire-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.wire-animated {
+  stroke-dasharray: 8, 4;
+  animation: wire-dash 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wire-animated {
+    animation: none;
+  }
+}

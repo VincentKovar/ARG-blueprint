@@ -1,0 +1,6 @@
+{
+  "name": "ARG Blueprint Ops",
+  "description": "Encrypted distributed ARG management dashboard with node graph planning, collaborative timelines, Drive/GitHub/Gmail connectors, hashed mini-games, and real-time team sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
